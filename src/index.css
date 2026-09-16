@@ -1,12 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400;1,9..144,700&family=Inter:wght@300;400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
   }
   
   body {
     transition: background-color 0.3s ease, color 0.3s ease;
   }
+}
+
+.font-serif-italic {
+  font-family: 'Fraunces', Georgia, serif;
+  font-style: italic;
 }
